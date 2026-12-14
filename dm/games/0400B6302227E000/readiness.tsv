@@ -1,0 +1,5 @@
+# What this game needs of an Android phone, for the launcher's readiness check (android/README.md "Readiness check"; the format in dm/games/README.md "Readiness rows").
+# Written by scripts/sync_nxnative.py for a profile imported from upstream nxnative: bring-up until someone plays it on Android (the launcher warns).
+# Replace this file (and drop the profile's nxnative_import.tsv) once the game is tested.
+
+status	bring-up

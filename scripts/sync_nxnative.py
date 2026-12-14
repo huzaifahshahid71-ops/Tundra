@@ -495,6 +495,28 @@ def update_games_table(upstream):
     readme.write_text('\n'.join(lines), encoding='utf-8')
 
 
+READINESS = ('# What this game needs of an Android phone, for the launcher\'s readiness check (android/README.md "Readiness check"; the format in dm/games/README.md "Readiness rows").\n'
+             '# Written by scripts/sync_nxnative.py for a profile imported from upstream nxnative: bring-up until someone plays it on Android (the launcher warns).\n'
+             '# Replace this file (and drop the profile\'s nxnative_import.tsv) once the game is tested.\n\nstatus\tbring-up\n')
+PROPS = REPO / 'android/app/gradle.properties'
+
+
+def register_imported():
+    """Each imported profile in dm/games is a bring-up game of the APK: its readiness.tsv status row, and its title ID in gradle.properties' nxGamesImported
+    (built when named with -PnxGames or the build workflows' games input; the default nxGames stays Polar's list, whose games have shader tables)"""
+    ids = sorted(d.name for d in GAMES.iterdir() if (d / MARK).is_file() and (d / 'game.tsv').is_file())
+    for g in ids:
+        if not (GAMES / g / 'readiness.tsv').is_file(): (GAMES / g / 'readiness.tsv').write_text(READINESS, encoding='utf-8')
+    if not PROPS.is_file(): return
+    lines = PROPS.read_text(encoding='utf-8').split('\n')
+    lines = [l for l in lines if not l.startswith(('nxGamesImported=', '# nxGamesImported:', '# Not in a default build: name them in -PnxGames'))]
+    at = next((i + 1 for i, l in enumerate(lines) if l.startswith('nxGames=')), len(lines))
+    lines[at:at] = ['# nxGamesImported: the games imported from upstream nxnative (scripts/sync_nxnative.py writes this row), each with a readiness.tsv status bring-up row.',
+                    '# Not in a default build: name them in -PnxGames=<title ID>,... (or the build workflows\' games input). dm/tools/tests/test_android_games.py counts them as supported.',
+                    'nxGamesImported=' + ','.join(ids)]
+    PROPS.write_text('\n'.join(lines), encoding='utf-8')
+
+
 def regenerate_docs():
     """The generated pages that list every profile's patches"""
     for tool in ('docs_patches.py',):
@@ -590,6 +612,7 @@ def main():
             st = work / gid
             prev = mine if mine.is_dir() else (PENDING / gid if (PENDING / gid).is_dir() else None)
             stage(d, st, prev, merge=ours)
+            if not ours and not (st / 'readiness.tsv').is_file(): (st / 'readiness.tsv').write_text(READINESS, encoding='utf-8')
             block, notes, info = assess(gid, st, known, tools, arch_ok)
             if ours and (mine / 'shader_map.tsv').is_file():
                 old, new = tsv_get(read_tsv(mine / 'game.tsv'), 'shader_versions'), tsv_get(read_tsv(st / 'game.tsv'), 'shader_versions')
@@ -639,6 +662,7 @@ def main():
 
     if not args.dry_run:
         update_games_table(up)
+        register_imported()
         regenerate_docs()
     if not args.dry_run and PENDING.is_dir() and not (PENDING / 'README.md').is_file():
         (PENDING / 'README.md').write_text('# Pending nxnative profiles\n\nProfiles from upstream nxnative that `scripts/sync_nxnative.py` held back: each folder\'s '

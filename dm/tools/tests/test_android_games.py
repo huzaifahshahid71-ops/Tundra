@@ -8,10 +8,16 @@ REPO = Path(__file__).resolve().parents[3]
 PROPS = REPO / 'android/app/gradle.properties'
 
 
-def default_games():
+def prop_games(key='nxGames'):
     for line in PROPS.read_text(encoding='utf-8').splitlines():
-        if line.startswith('nxGames='): return [g.strip() for g in line[len('nxGames='):].split(',') if g.strip()]
+        if line.startswith(key + '='): return [g.strip() for g in line[len(key) + 1:].split(',') if g.strip()]
     return []
+
+
+def default_games(): return prop_games('nxGames')
+
+
+def imported_games(): return prop_games('nxGamesImported')   # Tundra: profiles imported from nxnative (scripts/sync_nxnative.py), bring-up, built only when named
 
 
 def android_profiles():
@@ -28,7 +34,11 @@ class Games(unittest.TestCase):
         games = default_games()
         self.assertTrue(games, 'gradle.properties has no nxGames row')
         self.assertEqual(len(games), len(set(games)), 'a game twice in nxGames')
-        self.assertEqual(set(games), android_profiles(), 'nxGames must be the profiles with a readiness.tsv status row')
+        imported = imported_games()
+        self.assertFalse(set(games) & set(imported), 'a game in both nxGames and nxGamesImported')
+        self.assertEqual(set(games) | set(imported), android_profiles(), 'nxGames and nxGamesImported must be the profiles with a readiness.tsv status row')
+        for g in imported:
+            self.assertTrue((REPO / 'dm/games' / g / 'nxnative_import.tsv').is_file(), f'{g}: in nxGamesImported but not an imported profile')
         self.assertEqual(games[0], '040074A01BF12000', 'the first (the default game, the self-test\'s host) stays Donkey Kong Bananza')
 
     def test_listed_games_have_what_the_build_reads(self):

@@ -1,10 +1,10 @@
-<p align="center"><img src="../android/images/logo.svg" alt="Polar logo" width="128"></p>
+<p align="center"><img src="../android/images/logo.svg" alt="Tundra logo" width="128"></p>
 
-# Polar
+# Tundra
 
-Polar is a fork of [Banana Native](https://github.com/moceure/BananaNative), based on [nxnative](https://github.com/seedds/nxnative).
+Tundra is a fork of [Polar](https://github.com/hidayat077/Polar), itself a fork of [Banana Native](https://github.com/moceure/BananaNative), based on [nxnative](https://github.com/seedds/nxnative). It adds nxnative's game library to Polar's.
 
-It runs Switch and Switch 2 games on Android phones from your own console dumps. Like Wine, it does not emulate hardware: the game's ARM64 code runs natively on the phone's CPU while Polar handles Horizon OS system services and translates NVN graphics to Vulkan (with ahead-of-time shader translation to SPIR-V).
+It runs Switch and Switch 2 games on Android phones from your own console dumps. Like Wine, it does not emulate hardware: the game's ARM64 code runs natively on the phone's CPU while Tundra handles Horizon OS system services and translates NVN graphics to Vulkan (with ahead-of-time shader translation to SPIR-V).
 
 > [!NOTE]
 > Unofficial and experimental. This repository contains no Nintendo code, firmware, or keys, and does not decrypt anything. Use only dumps of games you own.
@@ -16,7 +16,7 @@ It runs Switch and Switch 2 games on Android phones from your own console dumps.
 
 ## Setup
 
-1. Install the Android APK (package name `dev.polar.android`) and grant **All files access**.
+1. Install the Android APK (package name `dev.polar.android`, kept from Polar so installs and saves carry over) and grant **All files access**.
 2. Prepare a game pack on PC/Mac (`scripts/polar.bat` or `scripts/polar.command`) or directly on the phone via **Add game** → **Prepare**.
 3. Launch the game from the app.
 
@@ -71,6 +71,23 @@ The [games table](../dm/games/README.md#games) lists every title the app knows a
 | [Persona 3 Reload](../dm/games/040091C0232EE000/README.md) | v262144 (Switch 2) | `040091C0232EE000` |
 | [MOUSE P.I. For Hire](../dm/games/040094B02455C000/README.md) | v458752 (Switch 2) | `040094B02455C000` |
 | [Guilty Gear Strive](../dm/games/0100AB401F136000/README.md) | 1.08 | `0100AB401F136000` |
+
+## Games imported from nxnative
+
+Tundra adds upstream [nxnative](https://github.com/seedds/nxnative)'s game library to Polar's. The [import report](../docs/nxnative_import.md) lists every imported game with its status, and the [games table](../dm/games/README.md#games) links each one's note. A profile holds no game code, only the game's settings and patches: you still prepare each game from your own dump.
+
+Imported games are **bring-up**: none has been played on Android yet, and the app warns before starting one. They are not in the default APK, which compiles a host for every game it carries. To get an APK with the games you own:
+
+1. On GitHub, open **Actions** → **build-apk** → **Run workflow**.
+2. In **games**, enter their title IDs, separated by commas (the import report has them).
+3. Download the APK from the run's artifacts.
+
+Games that cannot run on this host yet (32-bit games, and a few whose patches use rules this host cannot apply) are kept in `dm/games-pending` with the reason, and the build names it if you ask for one.
+
+To refresh the library from nxnative: `python3 scripts/sync_nxnative.py` (`--help` for its options).
+
+> [!WARNING]
+> Unverified on device / CI build pending: the imported games and the games input of the build have not been run on a phone or in CI yet.
 
 ## Licence and credits
 

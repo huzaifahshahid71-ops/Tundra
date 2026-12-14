@@ -6,6 +6,11 @@ on:
     branches: [android]
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      games:
+        description: 'Title IDs to build, comma-separated (any profile in dm/games, e.g. games imported from nxnative). Empty: the usual list.'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -90,6 +95,21 @@ jobs:
           key: gradle-${{ hashFiles('android/app/gradle/wrapper/gradle-wrapper.properties', 'android/app/build.gradle', 'android/app/settings.gradle', 'android/app/gradle.properties') }}
           restore-keys: |
             gradle-
+      - name: Pick games
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.games != '' }}
+        env:
+          GAMES: ${{ inputs.games }}
+        run: |
+          ids=$(echo "$GAMES" | tr -d ' ' | tr 'a-f' 'A-F' | tr ',' '\n' | awk 'NF && !seen[$0]++' | paste -sd, -)
+          for g in ${ids//,/ }; do
+            [[ "$g" =~ ^[0-9A-F]{16}$ ]] || { echo "::error::$g is not a title ID (16 hex digits)"; exit 1; }
+            if [ ! -f "dm/games/$g/game.tsv" ]; then
+              why=$(grep -h '^issue' "dm/games-pending/$g/nxnative_import.tsv" 2>/dev/null | cut -f2 | head -1)
+              echo "::error::no profile dm/games/$g${why:+ (held back: $why)}"; exit 1
+            fi
+          done
+          echo "Building: $ids"
+          echo "nxGames=$ids" >> "$GITHUB_ENV"
       - name: Build
         working-directory: android/app
         env:

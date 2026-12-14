@@ -9,20 +9,22 @@ It runs Switch and Switch 2 games on Android phones from your own console dumps.
 > [!NOTE]
 > Unofficial and experimental. This repository contains no Nintendo code, firmware, or keys, and does not decrypt anything. Use only dumps of games you own.
 
-## Game library
+## Games imported from nxnative
 
-`dm/games` holds 665 game profiles: Polar's 300 and 365 imported from nxnative (20 of those use settings this host ignores, flagged for review). A profile carries no game code, only the game's constants and patches; you still pack each game from your own dump. The list, with each game's status, is in [docs/nxnative_import.md](docs/nxnative_import.md).
+Tundra adds upstream [nxnative](https://github.com/seedds/nxnative)'s game library to Polar's. The [import report](docs/nxnative_import.md) lists every imported game with its status, and the [games table](dm/games/README.md#games) links each one's note. A profile holds no game code, only the game's settings and patches: you still prepare each game from your own dump.
 
-Imported games have passed every check against this host but have not been played on Android yet. Treat them as untested, and report what works.
+Imported games are **bring-up**: none has been played on Android yet, and the app warns before starting one. They are not in the default APK, which compiles a host for every game it carries. To get an APK with the games you own:
 
-To bring in new nxnative games:
+1. On GitHub, open **Actions** → **build-apk** → **Run workflow**.
+2. In **games**, enter their title IDs, separated by commas (the import report has them).
+3. Download the APK from the run's artifacts.
 
-```
-python3 scripts/sync_nxnative.py              # fetch upstream nxnative and import
-python3 scripts/sync_nxnative.py --dry-run    # only write the report
-```
+Games that cannot run on this host yet (32-bit games, and a few whose patches use rules this host cannot apply) are kept in `dm/games-pending` with the reason, and the build names it if you ask for one.
 
-The script imports only profiles that load cleanly in this host's rewriter. It holds back the ones that would not run (32-bit games, and patches in rule formats this rewriter cannot apply yet) in `dm/games-pending`, with the reason. It never changes Polar's own Android-tuned profiles unless you pass `--update-shared`. Run `python3 scripts/sync_nxnative.py --help` for all options.
+To refresh the library from nxnative: `python3 scripts/sync_nxnative.py` (`--help` for its options).
+
+> [!WARNING]
+> Unverified on device / CI build pending: the imported games and the games input of the build have not been run on a phone or in CI yet.
 
 ## Requirements
 
