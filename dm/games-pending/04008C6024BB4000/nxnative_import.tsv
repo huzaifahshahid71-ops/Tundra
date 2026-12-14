@@ -1,0 +1,4 @@
+# Imported from upstream nxnative by scripts/sync_nxnative.py. The profile is upstream's; a new run refreshes it (delete this file to keep it as Polar's own).
+upstream	6304ee3c50f92b400dc1fc8dd4e2c35950b70c69 2026-12-15
+status	blocked
+issue	patches.py function-matched rules fail Polar's checks: ValueError: a frame-step rule needs name, size, fingerprints and stub (and may name others or called_by) (upstream's newer rule kinds: locate / calls / fps_60, which Polar's rewriter cannot apply yet)

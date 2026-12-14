@@ -1,0 +1,663 @@
+title_id	name	status	issues
+0100000000010000	Super Mario Odyssey	polar	
+0100000011D90000	Pokémon Brilliant Diamond	polar	upstream's profile differs (--update-shared takes it)
+0100001019F6E000	Horizon Chase 2	ready	
+0100005027A18000	Graveyard Keeper 2	ready	
+010000C013C42000	Ken Follett's The Pillars of the Earth	ready	
+010001701248C000	Super Monkey Ball Banana Mania	ready	
+0100026016320000	River City Girls 2	ready	
+010002D00632E000	Yoku's Island Express	ready	
+010003402954C000	GRIME II	ready	
+010003F003A34000	Pokémon: Let's Go, Pikachu!	polar	
+0100041018810000	WRC Generations - The FIA WRC Official Game	review	kt_defaults.tsv: Polar has no dm/tools/kt_defaults.py to apply it
+01000500296CA000	Cubic Cosmos	ready	
+0100052004384000	Axiom Verge	polar	
+010005501E68C000	Ace Attorney Investigations Collection	polar	upstream's profile differs (--update-shared takes it)
+010006E0230AC000	Tales of Eternia Remastered	ready	
+0100073011382000	Fitness Boxing 2: Rhythm & Exercise	ready	
+010008C01E742000	Pokémon Friends	ready	
+0100092021C80000	Tomb Raider: Definitive Edition	ready	
+01000A001E978000	MIO: Memories in Orbit	ready	
+01000A10041EA000	The Elder Scrolls V: Skyrim	ready	
+01000AA018F24000	SANABI	ready	
+01000AD01F94A000	Tony Hawk's™ Pro Skater™ 3 + 4	ready	
+01000B20117B8000	Re:ZERO -Starting Life in Another World- The Prophecy of the Throne	ready	
+01000B900D8B0000	Cadence of Hyrule: Crypt of the NecroDancer featuring The Legend of Zelda	ready	
+01000BA01D500000	Touhou Mystia's Izakaya	ready	
+01000C0029156000	Dicevaders	ready	
+01000D3015088000	Mini Motorways	ready	
+01000F0002BB6000	Wargroove	ready	
+01000F1021FB0000	DRAGON QUEST MONSTERS: The Withered World	polar	upstream's profile differs (--update-shared takes it)
+010010A00A95E000	Sayonara Wild Hearts	ready	
+0100111004460000	SONIC FORCES	review	uses upstream helpers ported into dm/tools/nxn_compat_engine_patches.py (sonic_forces_render_binding, sonic_forces_render_divisor): they load, but have not run against Polar's tools on a real dump
+010012101468C000	Metroid Prime Remastered	polar	upstream's profile differs (--update-shared takes it)
+0100122023706000	PICROSS S SNK CLASSICS ＆ NEOGEO edition	ready	
+01001270012B6000	SONIC FORCES	review	uses upstream helpers ported into dm/tools/nxn_compat_engine_patches.py (sonic_forces_render_binding, sonic_forces_render_divisor): they load, but have not run against Polar's tools on a real dump
+010012B020FDA000	the Game Of Life for Nintendo Switch	ready	
+010012F017576000	Game Boy Advance – Nintendo Classics	ready	
+010013C00E930000	Hollow Knight: Silksong	polar	upstream's profile differs (--update-shared takes it)
+010014C011146000	Subnautica: Below Zero	polar	upstream's profile differs (--update-shared takes it)
+010014E00DB56000	Digimon Story Cyber Sleuth: Complete Edition	polar	
+010015100B514000	Super Mario Bros. Wonder	polar	
+0100152000022000	Mario Kart 8 Deluxe	polar	upstream's profile differs (--update-shared takes it)
+010016100A186000	SteamWorld Heist: Ultimate Edition	polar	
+010016101100A000	The House in Fata Morgana - Dreams of the Revenants Edition	ready	
+010016E004796000	Bridge Constructor Portal	polar	
+0100170008728000	ACA NEOGEO THE KING OF FIGHTERS '97	ready	
+010017A0128C4000	JoJo's Bizarre Adventure: All-Star Battle R	ready	
+0100182014022000	Grand Theft Auto: Vice City – The Definitive Edition	ready	
+0100183010F12000	JUMP FORCE Deluxe Edition	blocked	patches.py function-matched rules fail Polar's checks: AttributeError: 'types.SimpleNamespace' object has no attribute 'ue_cvars' (its frame-step stub reads a context field Polar's rewriter does not provide)
+0100187003A36000	Pokémon: Let's Go, Eevee!	polar	
+010018E011D92000	Pokémon Shining Pearl	polar	upstream's profile differs (--update-shared takes it)
+01001920156C2000	The Legend of Heroes: Trails from Zero	blocked	patches.py function-matched rules fail Polar's checks: ValueError: function patch needs name, size, fingerprints and cuts (upstream's newer rule kinds: locate / calls / fps_60, which Polar's rewriter cannot apply yet) | keys Polar does not read: vk_capture_route
+010019401051C000	Mario Strikers: Battle League	ready	
+0100199023B2E000	Atelier Ryza: Ever Darkness & the Secret Hideout DX	polar	upstream's profile differs (--update-shared takes it)
+010019A01E2F2000	Metroid Prime 4: Beyond	polar	
+01001B300B9BE000	Diablo III: Eternal Collection	polar	
+01001C8016B4E000	FIFA 23 Legacy Edition	polar	
+01001D301B83A000	Neva	ready	
+01001E0013208000	Capcom Arcade Stadium	ready	
+01001E9023920000	Trails in the Sky 1st Chapter (Asia)	blocked	patches.py function-matched rules fail Polar's checks: ValueError: function patch needs name, size, fingerprints and cuts (upstream's newer rule kinds: locate / calls / fps_60, which Polar's rewriter cannot apply yet) | uses upstream helpers ported into dm/tools/nxn_compat_engine_patches.py (sora_allocator_reservation, sora_allocator_reservation_binding): they load, but have not run against Polar's tools on a real dump
+01001F5010DFA000	Pokémon Legends: Arceus	polar	
+010020400E1C2000	Raging Loop	polar	
+0100204021538000	King of Tokyo	ready	
+010020D01AD24000	ANIMAL WELL	polar	upstream's profile differs (--update-shared takes it)
+010020D01B890000	Apollo Justice: Ace Attorney Trilogy	polar	
+0100210019428000	Prince of Persia: The Lost Crown	ready	
+010021101831E000	Return to Monkey Island	ready	
+0100217023F6C000	Well Dweller	polar	
+010021A0197BA000	Picross S9	ready	
+010022D016030000	Voice of Cards: The Beasts of Burden	ready	
+010023301E41C000	Fate/stay night REMASTERED	polar	
+010024601BB16000	Tomb Raider I-III Remastered Starring Lara Croft	ready	
+010025801CEA8000	stitch.	polar	
+010025901432A000	Picross S6	ready	
+01002620102C6000	BioShock 2 Remastered	polar	upstream's profile differs (--update-shared takes it)
+010026300BA4A000	Slay the Spire	polar	upstream's profile differs (--update-shared takes it)
+0100273013ECA000	Summer Pockets REFLECTION BLUE	ready	
+0100274004052000	PAYDAY 2	ready	
+010027400CDC6000	Divinity: Original Sin 2 - Definitive Edition	polar	
+0100276009872000	ŌKAMI HD	polar	
+0100277011F1A000	Super Mario Bros. 35	ready	
+010028600EBDA000	Super Mario 3D World + Bowser's Fury	polar	
+010029300E5C4000	The Stanley Parable: Ultra Deluxe	ready	
+010029B0118E8000	Need For Speed™ Hot Pursuit Remastered	polar	upstream's profile differs (--update-shared takes it)
+010029B018432000	Ghost Trick: Phantom Detective	polar	upstream's profile differs (--update-shared takes it)
+010029D00E740000	DOOM 3	polar	
+010029F01BA3E000	Xuan Yuan Sword 7	ready	
+01002AA026586000	Maid of Salvation	ready	
+01002AF014F4C000	NINJA GAIDEN 3: Razor's Edge	ready	
+01002B00111A2000	Hyrule Warriors: Age of Calamity	polar	upstream's profile differs (--update-shared takes it)
+01002B30028F6000	Celeste	polar	
+01002C9022770000	Trails in the Sky 1st Chapter	blocked	patches.py function-matched rules fail Polar's checks: ValueError: function patch needs name, size, fingerprints and cuts (upstream's newer rule kinds: locate / calls / fps_60, which Polar's rewriter cannot apply yet) | uses upstream helpers ported into dm/tools/nxn_compat_engine_patches.py (sora_allocator_reservation, sora_allocator_reservation_binding): they load, but have not run against Polar's tools on a real dump
+01002CC003FE6000	Starlink: Battle for Atlas	ready	
+01002CD00A51C000	Baba Is You	polar	
+01002CE017D26000	Picross S8	ready	
+01002D4007AE0000	Mega Man Legacy Collection	polar	
+01002DA013484000	The Legend of Zelda: Skyward Sword HD	polar	
+01002DD016E50000	CAPCOM FIGHTING COLLECTION	ready	
+01002E7016C46000	Cult of the Lamb	polar	upstream's profile differs (--update-shared takes it)
+01002EF01A316000	Brotato	ready	
+01002FC00412C000	Little Nightmares	ready	
+01002FF008C24000	Ring Fit Adventure	ready	
+0100300012F2A000	Advance Wars 1+2: Re-Boot Camp	polar	upstream's profile differs (--update-shared takes it)
+010031101D400000	Shantae Advance: Risky Revolution	ready	
+010031200E044000	Two Point Hospital	ready	
+0100317013770000	Mario + Rabbids® Sparks of Hope	polar	upstream's profile differs (--update-shared takes it)
+010031F019294000	Super Monkey Ball Banana Rumble	polar	upstream's profile differs (--update-shared takes it)
+010032E00E6E2000	Return of the Obra Dinn	polar	
+010033500E0DC000	Curious Expedition 2	ready	
+0100346017304000	Taiko Risshiden V DX	polar	upstream's profile differs (--update-shared takes it)
+010034D02340E000	Pokémon LeafGreen Version	ready	
+0100354017668000	A Little to the Left	polar	
+010035E0184E2000	Gloomhaven	ready	
+010035F022078000	DRAGON BALL: Sparking! ZERO	polar	
+01003620068EA000	Hand of Fate 2	ready	
+010036B0034E4000	Super Mario Party	ready	
+010036D01937E000	Jack Jeanne	ready	
+010036E00FB20000	The Great Ace Attorney Chronicles	polar	upstream's profile differs (--update-shared takes it)
+010036F01AE9E000	Pentiment	polar	
+0100371013B3E000	Shadowrun Returns	ready	
+010037C01B982000	Xuan Yuan Sword: Mists Beyond the Mountains	review	keys Polar does not read: gl_capture_route, glslc_capture_route
+010037C022390000	Hitman: Absolution	review	feral_defaults.tsv: Polar has no dm/tools/feral_defaults.py to apply it
+010038600B27E000	Bastion	polar	
+010038900DFE0000	What Remains of Edith Finch	polar	upstream's profile differs (--update-shared takes it)
+010038B015560000	FINAL FANTASY TACTICS - The Ivalice Chronicles	polar	upstream's profile differs (--update-shared takes it)
+010039301B7E0000	ACE COMBAT™7: SKIES UNKNOWN DELUXE EDITION	ready	
+01003A30012C0000	LEGO® CITY UNDERCOVER	ready	
+01003A8019D74000	R-Type Tactics I • II Cosmos	ready	
+01003AF0200B0000	Rune Factory: Guardians of Azuma	ready	
+01003B4015BE4000	The Sokoban	ready	
+01003BC0000A0000	Splatoon 2	polar	
+01003D90058FC000	CrossCode	ready	
+01003DC0144B6000	Outer Wilds	polar	
+01003E601E324000	DRAGON QUEST III HD-2D Remake	polar	
+01003EC027CC8000	Deep Rock Galactic: Survivor	ready	
+01003F00163CE000	Batman: Arkham City	ready	
+01003F800CF5C000	NARUTO SHIPPUDEN: ULTIMATE NINJA STORM 4 ROAD TO BORUTO	ready	
+01003FC01670C000	13 Sentinels: Aegis Rim	polar	
+010040502453E000	Vampire Crawlers	ready	
+010040701B948000	STAR WARS™: Battlefront Classic Collection	ready	
+010040801A4C8000	Blasphemous 2	polar	upstream's profile differs (--update-shared takes it)
+0100416004C00000	DOOM	ready	
+010042000A986000	DRAGON QUEST BUILDERS 2	polar	
+01004200189F4000	Factorio	polar	upstream's profile differs (--update-shared takes it)
+0100429011144000	Subnautica	polar	upstream's profile differs (--update-shared takes it)
+010042B015582000	Spelunker HD Deluxe	ready	
+010042C011476000	Unrailed!	ready	
+010042D00D900000	LEGO® Star Wars™: The Skywalker Saga	polar	
+0100430013120000	Shantae	ready	
+010043B013C5C000	NEO: The World Ends with You	ready	
+010044500C182000	Sid Meier's Civilization VI	polar	
+0100453012FEA000	Green Hell	ready	
+0100453019AA8000	Xenoblade Chronicles X: Definitive Edition	polar	
+010045301B86C000	Romancing SaGa 2: Revenge of the Seven	ready	
+010045B018EC2000	WarioWare: Move It!	ready	
+010045C014650000	13 Sentinels: Aegis Rim (Japan)	polar	
+010046701B488000	SHINOBI: Art of Vengeance	ready	
+01004680124E6000	Bloodstained: Curse of the Moon 2	polar	
+010047700D540000	Clubhouse Games: 51 Worldwide Classics	ready	
+010048200AFC2000	ACA NEOGEO THE KING OF FIGHTERS 2001	ready	
+010048701995E000	Luigi's Mansion 2 HD	blocked	arch 32: 32-bit games need upstream's ARM32 translator, which Polar does not have
+01004890117B2000	A Short Hike	ready	
+010049900F546000	Super Mario 3D All-Stars	polar	
+010049900F546001	Super Mario 3D All-Stars: Super Mario 64	polar	upstream's profile differs (--update-shared takes it)
+010049900F546002	Super Mario 3D All-Stars: Super Mario Sunshine	polar	
+010049901D704000	Shin chan: Shiro and the Coal Town	ready	
+010049C0075F0000	OPUS: The Day We Found Earth	ready	
+01004A4010FEA000	Bayonetta 3	polar	
+01004A600EC0A000	Immortals Fenyx Rising	polar	upstream's profile differs (--update-shared takes it)
+01004AB00A260000	DARK SOULS: REMASTERED	polar	
+01004AD014BF0000	Sonic Frontiers	ready	
+01004B800AF5A000	Bloodstained: Curse of the Moon	polar	
+01004C000AFDC000	ACA NEOGEO METAL SLUG 5	ready	
+01004D300C5AE000	Kirby and the Forgotten Land	polar	upstream's profile differs (--update-shared takes it)
+01004D5023B32000	Atelier Ryza 2: Lost Legends & the Secret Fairy DX	ready	
+01004FF021942000	EA SPORTS FC 26	ready	
+010050F00BC1A000	Resident Evil	polar	upstream's profile differs (--update-shared takes it)
+010051701FB46000	Monster Train 2	polar	upstream's profile differs (--update-shared takes it)
+010051C0134F8000	DRAGON BALL Z: KAKAROT + A NEW POWER AWAKENS SET	polar	upstream's profile differs (--update-shared takes it)
+010051D00E3A4000	Rune Factory 4 Special	blocked	arch 32: 32-bit games need upstream's ARM32 translator, which Polar does not have
+010051D010FC2000	Yo-kai Gakuen Y: Waiwai Gakuen Seikatsu	ready	
+010051F0207B2000	Tomodachi Life: Living the Dream	ready	
+0100522014E10000	Islanders	ready	
+0100522020894000	ISLANDERS: New Shores	ready	
+01005270232F2000	OCTOPATH TRAVELER 0	polar	upstream's profile differs (--update-shared takes it)
+010052A00B5D2000	LEGO Harry Potter Collection	ready	
+0100535012974000	Hades	polar	upstream's profile differs (--update-shared takes it)
+0100544020572000	Atelier Yumia: The Alchemist of Memories & the Envisioned Land	blocked	patches.py function-matched rules fail Polar's checks: ValueError: function patch needs name, size, fingerprints and cuts (upstream's newer rule kinds: locate / calls / fps_60, which Polar's rewriter cannot apply yet)
+010054B01AD92000	Unicorn Overlord (Asia)	polar	
+010054E01D878000	EA SPORTS FC 25	ready	
+0100554023408000	Pokémon FireRed Version	ready	
+010055700CEA8000	SD GUNDAM G GENERATION CROSS RAYS	polar	upstream's profile differs (--update-shared takes it)
+010055D009F78000	Fire Emblem: Three Houses	polar	upstream's profile differs (--update-shared takes it)
+0100563010E0C000	WarioWare: Get It Together!	ready	
+010056500AD50000	Rogue Legacy	ready	
+010056B015FE8000	NieR:Automata The End of YoRHa Edition	polar	upstream's profile differs (--update-shared takes it)
+010057A01E4D4000	TSUKIHIME A piece of blue glass moon	polar	
+010057D0021E8000	Shovel Knight: Treasure Trove	ready	
+010057D006492000	OCTOPATH TRAVELER	polar	upstream's profile differs (--update-shared takes it)
+010057D00B612000	Into The Breach	ready	
+0100582010AE0000	Crysis 2 Remastered	review	keys Polar does not read: mem_39bit | ini_defaults.tsv: Polar has no dm/tools/ini_defaults.py to apply it
+0100583001DCA000	ACA NEOGEO THE KING OF FIGHTERS '99	ready	
+01005970258FE000	Bluey's Happy Snaps	ready	
+010059D020C26000	MARVEL Cosmic Invasion	ready	
+01005B901F8EE000	LEGO® Voyagers	ready	
+01005C600AC68000	Valkyria Chronicles 4	ready	
+01005CA01580E000	Persona 5 Royal	polar	upstream's profile differs (--update-shared takes it)
+01005CF01E784000	Teenage Mutant Ninja Turtles: Splintered Fate	ready	
+01005D001AE48000	Double Dragon Gaiden: Rise of the Dragons	ready	
+01005EA01C0FC000	SONIC X SHADOW GENERATIONS	ready	
+01005EA01C0FC001	Sonic Generations	ready	
+01005FF002E2A000	Rayman Legends: Definitive Edition	polar	
+01006000040C2000	Yoshi's Crafted World	polar	upstream's profile differs (--update-shared takes it)
+0100606026F12000	FINAL FANTASY RESONANCE	polar	upstream's profile differs (--update-shared takes it)
+010061D00DB74000	Ori and the Blind Forest: Definitive Edition	polar	
+0100620012D6E000	Big Brain Academy: Brain vs. Brain	polar	
+010062B01525C000	Persona 4 Golden	polar	
+010062E01FE0C000	Digimon Story Time Stranger	polar	
+010063100B2C2000	Cytus α	polar	
+0100633007D48000	Hollow Knight	polar	upstream's profile differs (--update-shared takes it)
+010063301BD50000	SUPER ROBOT WARS Y	polar	upstream's profile differs (--update-shared takes it)
+010063F014176000	Danganronpa V3: Killing Harmony Anniversary Edition	ready	
+0100646009FBE000	Dead Cells	polar	
+010064800F66A000	Borderlands: Game of the Year Edition	polar	
+010065301A2E0000	Star Ocean: The Second Story R	polar	upstream's profile differs (--update-shared takes it)
+010065A014024000	Grand Theft Auto: San Andreas – The Definitive Edition	ready	
+010066101A55A000	Little Nightmares III	polar	upstream's profile differs (--update-shared takes it)
+0100670014482000	Assassin’s Creed® The Ezio Collection	ready	
+0100670014482001	Assassin’s Creed Brotherhood	ready	
+0100670014482002	Assassin’s Creed Revelations	ready	
+0100670014482003	Assassin’s Creed Revelations — The Lost Archive	ready	
+010067300059A000	Mario + Rabbids Kingdom Battle	polar	upstream's profile differs (--update-shared takes it)
+010069301E220000	MARVEL vs. CAPCOM Fighting Collection: Arcade Classics	ready	
+010069401ADB8000	Unicorn Overlord	polar	
+0100696014F4A000	NINJA GAIDEN Σ2	ready	
+0100698009C6E000	Blasphemous	polar	
+010069C00401A000	RIVE: Ultimate Edition	ready	
+010069C01AB82000	SHIN MEGAMI TENSEI V: Vengeance	polar	
+01006A800016E000	Super Smash Bros. Ultimate	polar	upstream's profile differs (--update-shared takes it)
+01006B0016AD6000	Taiko no Tatsujin: Rhythm Festival	ready	
+01006B601380E000	Kirby’s Return to Dream Land Deluxe	polar	upstream's profile differs (--update-shared takes it)
+01006BB00800A000	NARUTO SHIPPUDEN™: Ultimate Ninja® STORM 3 Full Burst	polar	
+01006BB00C6F0000	The Legend of Zelda: Link's Awakening	polar	upstream's profile differs (--update-shared takes it)
+01006BD001E06000	Minecraft: Nintendo Switch Edition	ready	
+01006C100EC08000	Minecraft Dungeons	ready	
+01006C300E9F0000	DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition	polar	
+01006C5015E84000	Disco Elysium - The Final Cut	ready	
+01006CB010840000	Oceanhorn 2: Knights of the Lost Realm	polar	
+01006D0017F7A000	Mario & Luigi: Brothership	polar	
+01006D00241E6000	Unrailed 2: Back on Track	ready	
+01006DC010326000	BRAVELY DEFAULT Ⅱ	polar	
+01006E001823C000	Sonic Racing: CrossWorlds	review	uses upstream helpers ported into dm/tools/nxn_compat_nso_match.py (adrp_add_target): they load, but have not run against Polar's tools on a real dump
+01006E5019C5A000	PARANORMASIGHT: The Seven Mysteries of Honjo	ready	
+01006F0004FB4000	ACA NEOGEO THE KING OF FIGHTERS '96	ready	
+01006F40119B6000	Cultist Simulator: Initiate Edition	ready	
+01006F600FFC8000	LEGO® MARVEL Super Heroes	ready	
+01006F7001D10000	Monster Boy and the Cursed Kingdom	ready	
+01006F8002326000	Animal Crossing: New Horizons	polar	upstream's profile differs (--update-shared takes it)
+01006FD0080B2000	Overcooked! 2	ready	
+01006FE013472000	Mario Party Superstars	polar	
+010070201D1BA000	Core Keeper	ready	
+010070E022546000	Fate/hollow ataraxia REMASTERED	polar	
+0100713016CCC000	AI: THE SOMNIUM FILES - nirvanA Initiative	polar	upstream's profile differs (--update-shared takes it)
+010071400F836000	Voice of Cards: The Isle Dragon Roars	ready	
+010071F0143EA000	Fire Emblem Warriors: Three Hopes	ready	
+010072000BD32000	WORLD OF FINAL FANTASY MAXIMA	ready	
+01007200201C8000	Stella of The End	ready	
+0100726014352000	Diablo II: Resurrected	polar	
+01007300020FA000	ASTRAL CHAIN	polar	
+01007330027EE000	ULTRA STREET FIGHTER II: The Final Challengers	polar	
+0100748009A28000	Manual Samuel	ready	
+010074F013262000	Xenoblade Chronicles 3	polar	upstream's profile differs (--update-shared takes it)
+0100751018DBA000	WITCH ON THE HOLY NIGHT	ready	
+010075101EF84000	Stray	polar	
+0100755017EE0000	FANTASY LIFE i: The Girl Who Steals Time	ready	
+010075D00E8BA000	Alien: Isolation	polar	
+010076D00E4BA000	Risk of Rain 2	ready	
+010076F0049A2000	Bayonetta	polar	
+0100777022394000	Cozy Land	polar	upstream's profile differs (--update-shared takes it)
+0100781020710000	NINJA GAIDEN: Ragebound	ready	
+01007820196A6000	Red Dead Redemption	polar	
+010078C021280000	Monument Valley 2	ready	
+010078D000F88000	DRAGON BALL XENOVERSE 2 FOR NINTENDO SWITCH	polar	
+010079500E0DA000	Curious Expedition	ready	
+01007960049A0000	Bayonetta 2	polar	
+010079701C15C000	Eigengrau	ready	
+01007A2027548000	Trails in the Sky 2nd Chapter	polar	
+01007A3009184000	Princess Peach: Showtime!	polar	
+01007B5017A12000	Sifu	ready	
+01007B600D5BC000	Devil May Cry 3 Special Edition	polar	
+01007BB017812000	Portal	polar	
+01007C50132C8000	Ace Angler: Fishing Spirits	polar	
+01007C6012CC8000	Minecraft Legends	ready	
+01007CB025C58000	Volcano Princess	polar	
+01007D7001D0E000	Oceanhorn	polar	
+01007DA0134C0000	Rogue Legacy 2	ready	
+01007E100456C000	Guacamelee! 2	polar	
+01007E3006DDA000	Kirby Star Allies	polar	
+01007E301AA90000	Professor Layton and the New World of Steam	ready	
+01007EC013ABC000	Spelunky 2	review	keys Polar does not read: mem_alias_align
+01007EF00011E000	The Legend of Zelda: Breath of the Wild	polar	upstream's profile differs (--update-shared takes it)
+01007F600B134000	Assassin's Creed® Ⅲ Remastered	polar	
+01007FB013B10000	Alba	ready	
+01007FC00206E000	The LEGO® NINJAGO® Movie Video Game	ready	
+0100800015926000	Suika Game	ready	
+0100801011C3E000	Persona 5 Strikers	polar	
+010080B00AD66000	Undertale	blocked	patches.py function-matched rules fail Polar's checks: ValueError: function patch needs name, size, fingerprints and cuts (upstream's newer rule kinds: locate / calls / fps_60, which Polar's rewriter cannot apply yet)
+0100812014172000	Danganronpa: Trigger Happy Havoc Anniversary Edition	ready	
+010081A00EE62000	Boomerang Fu	polar	
+010081D01E246000	Ticket To Ride	ready	
+010082400BCC6000	Untitled Goose Game	ready	
+0100830004FB6000	L.A. Noire	polar	upstream's profile differs (--update-shared takes it)
+01008310154C4000	Shadowrun: Dragonfall - Director's Cut	ready	
+010083A014174000	Danganronpa 2: Goodbye Despair Anniversary Edition	ready	
+010086300486E000	ACA NEOGEO METAL SLUG 2	ready	
+010086A022444000	BALL x PIT	polar	
+010086C00AF7C000	Yo-kai Watch 4 PuraPura	ready	
+010087701B092000	Persona 5 Tactica	polar	
+010088501B8F2000	Cat Quest III	ready	
+010089701567A000	Picross S GENESIS & Master System edition	ready	
+010089A0197E4000	Vampire Survivors	ready	
+010089B00D09C000	AI: THE SOMNIUM FILES	polar	
+010089C01E9CA000	SteamWorld Heist II	polar	
+01008B900DC0A000	FINAL FANTASY VIII Remastered	polar	
+01008BA02525A000	Dispatch	ready	
+01008BC024FDE000	STEINS;GATE RE:BOOT	polar	
+01008C0016544000	Sea of Stars	polar	upstream's profile differs (--update-shared takes it)
+01008C2019598000	Bluey: The Videogame	ready	
+01008C50239BE000	Plants vs. Zombies: Replanted for Nintendo Switch™	ready	
+01008CB0156BC000	The Legend of Heroes: Trails into Reverie	polar	
+01008CB01E52E000	DOOM + DOOM II	ready	
+01008CD0172D6000	DREDGE	ready	
+01008CF01BAAC000	The Legend of Zelda: Echoes of Wisdom	polar	upstream's profile differs (--update-shared takes it)
+01008D300C50C000	Super Nintendo Entertainment System – Nintendo Classics	polar	
+01008D7016438000	13 Sentinels: Aegis Rim (Asia)	polar	
+01008D900B984000	FEZ	ready	
+01008D9022462000	The Rogue Prince of Persia	polar	
+01008DB008C2C000	Pokémon Shield	polar	upstream's profile differs (--update-shared takes it)
+01008DD013200000	Ori and the Will of the Wisps	polar	
+01008E700CAAC000	Istanbul: Digital Edition	ready	
+01008EF00C900000	The Journey Down Trilogy	ready	
+01008F1008DA6000	Darkest Dungeon	ready	
+01008F2005154000	South Park: The Fractured But Whole	polar	upstream's profile differs (--update-shared takes it)
+01008F4014A74000	UnMetal	polar	upstream's profile differs (--update-shared takes it)
+01008F6008C5E000	Pokémon Violet	polar	upstream's profile differs (--update-shared takes it)
+01008F701C074000	Sonic Superstars	polar	
+01008FD004DB6000	ACA NEOGEO METAL SLUG X	ready	
+01009040091E0000	Wolfenstein II: The New Colossus	ready	
+010090C022978000	KINGDOM HEARTS - HD 1.5+2.5 ReMIX -	ready	
+010090C022978001	KINGDOM HEARTS FINAL MIX	ready	
+010090C022978002	KINGDOM HEARTS Re:Chain of Memories	ready	
+010090C022978003	KINGDOM HEARTS II FINAL MIX	ready	
+010090C022978004	KINGDOM HEARTS Birth by Sleep FINAL MIX	ready	
+010090C022978005	KINGDOM HEARTS Theater	ready	
+0100918018510000	NEEDY STREAMER OVERLOAD	ready	
+0100921006A04000	Night in the Woods	ready	
+010092A00D43C000	The Talos Principle	review	gro_defaults.tsv: Polar has no dm/tools/gro_defaults.py to apply it
+010092A0172E4000	It Takes Two	polar	upstream's profile differs (--update-shared takes it)
+010092B0091D0000	Team Sonic Racing	polar	upstream's profile differs (--update-shared takes it)
+01009320084A4000	SteamWorld Dig	polar	
+010093801237C000	Metroid Dread	polar	upstream's profile differs (--update-shared takes it)
+010094E00B52E000	CAPCOM BEAT 'EM UP BUNDLE	ready	
+010095300B6A4000	South Park: The Stick of Truth	polar	
+010095E018944000	Atelier Ryza 3: Alchemist of the End & the Secret Key	polar	
+0100965017338000	Super Mario Party Jamboree	polar	
+010096F00FF22000	Borderlands 2: Game of the Year Edition	ready	
+010097100EDD6000	Little Nightmares II	ready	
+01009720213B0000	CAPTAIN TSUBASA 2: WORLD FIGHTERS	polar	upstream's profile differs (--update-shared takes it)
+010097F018538000	DAVE THE DIVER	polar	upstream's profile differs (--update-shared takes it)
+0100990011866000	Aokana - Four Rhythms Across the Blue	ready	
+01009970122E4000	Borderlands 3	ready	adapted: added tex_flush_upload on (upstream has it on for every game; Polar requires it with tex_dirty_upload on)
+010099801870E000	Atari 50: The Anniversary Celebration	ready	
+010099801C4FA000	METAL GEAR SOLID: Peace Walker - Master Collection Version	polar	
+010099801C4FA001	METAL GEAR SOLID: Peace Walker - Master Collection Version (Game)	polar	
+010099C022B96000	Super Mario Galaxy	polar	
+010099F013898000	World War Z	ready	
+01009A9012022000	Atelier Ryza 2: Lost Legends & the Secret Fairy	polar	
+01009AA000FAA000	Sonic Mania	ready	
+01009AD023F90000	PICROSS S CAPCOM CLASSICS edition	ready	
+01009B2016104000	Picross S7	ready	
+01009B90006DC000	Super Mario Maker 2	ready	
+01009B900401E000	Overcooked! Special Edition	ready	
+01009BC00C38A000	The Binding of Isaac: Rebirth	polar	
+01009BF0072D4000	Captain Toad: Treasure Tracker	polar	
+01009C8009026000	LIMBO	ready	
+01009CC00C97C000	DEAD OR ALIVE Xtreme 3 Scarlet	ready	
+01009CE00AFAE000	ACA NEOGEO METAL SLUG 4	ready	
+01009D901BC56000	Donkey Kong Country Returns HD	polar	
+01009DC001DB6000	ACA NEOGEO THE KING OF FIGHTERS '95	ready	
+01009F20086A0000	Ikaruga	ready	
+01009F301D746000	The Rise of the Golden Idol	ready	
+01009F701688E000	Lorelei and the Laser Eyes	ready	
+0100A00019DE0000	Hades II	polar	upstream's profile differs (--update-shared takes it)
+0100A0800E9C4000	The Witcher 3: Wild Hunt — Complete Edition	polar	upstream's profile differs (--update-shared takes it)
+0100A0902789A000	SpongeBob SquarePants: Titans of the Tide	ready	
+0100A0D02127E000	Monument Valley	ready	
+0100A1A029580000	SONIC PICO PARK	ready	
+0100A1C00359C000	TowerFall	ready	
+0100A21017C42000	Another Crab's Treasure	ready	
+0100A250097F0000	DRAGON BALL FighterZ	polar	
+0100A3501946E000	OCTOPATH TRAVELER II	polar	
+0100A3900C3E2000	Paper Mario: The Origami King	polar	upstream's profile differs (--update-shared takes it)
+0100A3D008C5C000	Pokémon Scarlet	polar	upstream's profile differs (--update-shared takes it)
+0100A3E015E2C000	MIYAMOTO	ready	
+0100A4C023B34000	Atelier Ryza 3: Alchemist of the End & the Secret Key DX	ready	
+0100A4E00F670000	Barony	review	keys Polar does not read: gl_capture_route
+0100A5B00BDC6000	FINAL FANTASY VII	ready	
+0100A5C00D162000	Cuphead	polar	upstream's profile differs (--update-shared takes it)
+0100A6301214E000	Fire Emblem Engage	polar	upstream's profile differs (--update-shared takes it)
+0100A77018EA0000	DRAGON QUEST MONSTERS: The Dark Prince	ready	
+0100A7C01B792000	Minecraft Dungeons II	polar	upstream's profile differs (--update-shared takes it)
+0100A83022A22000	Absolum	polar	
+0100A88012504000	art of rally	ready	
+0100A8E016236000	Kirby's Dream Buffet	polar	upstream's profile differs (--update-shared takes it)
+0100A9D01C446000	DRAGON QUEST VII Reimagined	polar	
+0100AA001415E000	FINAL FANTASY VI	polar	upstream's profile differs (--update-shared takes it)
+0100AA201415C000	FINAL FANTASY V	polar	upstream's profile differs (--update-shared takes it)
+0100AAA00ACBE000	Risk of Rain	ready	
+0100ABD01785C000	Portal 2	polar	
+0100ABF008968000	Pokémon Sword	polar	upstream's profile differs (--update-shared takes it)
+0100AC20128AC000	CHRONO CROSS: THE RADICAL DREAMERS EDITION	ready	
+0100AC20128AC001	CHRONO CROSS	ready	
+0100AC20128AC002	RADICAL DREAMERS	ready	
+0100AC30133EC000	Picross S5	ready	
+0100ACD0163D0000	Batman: Arkham Knight	polar	upstream's profile differs (--update-shared takes it)
+0100AD10102B2000	BioShock Remastered	polar	upstream's profile differs (--update-shared takes it)
+0100AD10185F8000	Nintendo World Championships: NES Edition	ready	
+0100AD401A2F0000	Wargroove 2	ready	
+0100AD80208A8000	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2	ready	
+0100ADA012370000	Shantae: Risky's Revenge - Director's Cut	ready	
+0100AE0003424000	Shantae: Half-Genie Hero	ready	
+0100AE00096EA000	Hyrule Warriors: Definitive Edition	polar	
+0100B04011742000	Monster Hunter Rise	polar	upstream's profile differs (--update-shared takes it)
+0100B05026436000	TetherGeist	review	keys Polar does not read: nro_optional
+0100B1A00D8CE000	DOOM: Eternal	ready	
+0100B1C0249B4000	Frostpunk	ready	
+0100B31015AF8000	Death's Door	ready	
+0100B36008F90000	INAZUMA ELEVEN: Victory Road	ready	
+0100B3C014BDA000	SEGA Genesis – Nintendo Switch Online	ready	
+0100B3F000BE2000	POKKÉN TOURNAMENT DX	ready	
+0100B42001DB4000	ACA NEOGEO THE KING OF FIGHTERS '98	ready	
+0100B620139D8000	The Game Of Life 2	ready	
+0100B62017E68000	Shovel Knight Dig	ready	
+0100B63016916000	My Time at Sandrock	polar	upstream's profile differs (--update-shared takes it)
+0100B6800B5C8000	Graveyard Keeper	ready	
+0100B7C00933A000	Pikmin 4	polar	upstream's profile differs (--update-shared takes it)
+0100B87017D94000	SUPER BOMBERMAN R 2	ready	
+0100B8A026F14000	FINAL FANTASY RESONANCE (Asian release)	polar	upstream's profile differs (--update-shared takes it)
+0100B8E016F76000	NieR:Automata The End of YoRHa Edition	polar	upstream's profile differs (--update-shared takes it)
+0100B9201406A000	Neon White	ready	
+0100B97002B44000	ACA NEOGEO THE KING OF FIGHTERS 2000	ready	
+0100B99019412000	Mario vs. Donkey Kong	polar	upstream's profile differs (--update-shared takes it)
+0100BA0003EEA000	Picross S	ready	
+0100BA4026E94000	Castlevania: Belmont's Curse	polar	upstream's profile differs (--update-shared takes it)
+0100BA8001DC6000	ACA NEOGEO METAL SLUG 3	ready	
+0100BAB00E8C0000	LANGRISSERⅠ&Ⅱ	ready	
+0100BC0018138000	Super Mario RPG	polar	upstream's profile differs (--update-shared takes it)
+0100BC300CB48000	FINAL FANTASY X/X-2 HD Remaster	polar	
+0100BC60099FE000	Iconoclasts	polar	
+0100BDE00862A000	Mario Tennis Aces	blocked	patches.py function-matched rules fail Polar's checks: ValueError: function patch needs name, size, fingerprints and cuts (upstream's newer rule kinds: locate / calls / fps_60, which Polar's rewriter cannot apply yet)
+0100BE1025DA8000	Opus Magnum: Complete Edition	ready	
+0100BE7013E06000	Ni no Kuni II: Revenant Kingdom PRINCE’S EDITION	ready	
+0100BF00112C0000	Catherine: Full Body	polar	
+0100BF500207C000	Bloodstained: Ritual of the Night	polar	
+0100C0401921A000	River City: Rival Showdown	ready	
+0100C07018CA6000	Baten Kaitos I & II HD Remaster	ready	
+0100C07018CA6001	Baten Kaitos I	ready	
+0100C07018CA6002	Baten Kaitos II	ready	
+0100C0E00F0AC000	Double Dragon & Kunio-kun: Retro Brawler Bundle	ready	
+0100C1500B82E000	The World Ends with You -Final Remix-	ready	
+0100C18014DC0000	Unavowed	ready	
+0100C1F0051B6000	Donkey Kong Country: Tropical Freeze	polar	upstream's profile differs (--update-shared takes it)
+0100C2500FC20000	Splatoon 3	ready	
+0100C250115DC000	Picross S4	ready	
+0100C2A01A730000	ROMANCE OF THE THREE KINGDOMS 8 REMAKE	polar	upstream's profile differs (--update-shared takes it)
+0100C3601518C000	Sid Meier's Civilization VII	polar	upstream's profile differs (--update-shared takes it)
+0100C39012E2A000	Voice of Cards: The Forsaken Maiden	ready	
+0100C3C012718000	Grand Theft Auto III – The Definitive Edition	ready	
+0100C49025D3E000	EA SPORTS FC 27	polar	upstream's profile differs (--update-shared takes it)
+0100C510166F0000	Chained Echoes	polar	upstream's profile differs (--update-shared takes it)
+0100C610154CA000	Shadowrun: Hong Kong - Extended Edition	ready	
+0100C62011050000	Game Boy – Nintendo Classics	ready	
+0100C6F01C4F8000	METAL GEAR SOLID: Peace Walker - Master Collection Version (Japan)	ready	
+0100C6F01C4F8001	METAL GEAR SOLID: Peace Walker - Master Collection Version (Japan, Game)	review	uses upstream helpers ported into dm/tools/nxn_compat_engine_patches.py (peace_walker_60_fps, peace_walker_60_fps_binding, peace_walker_render_thread_sync, peace_walker_render_thread_sync_binding): they load, but have not run against Polar's tools on a real dump
+0100C9600A88E000	Picross S2	ready	
+0100C9801FEE6000	Yakuza Kiwami	ready	
+0100C9A00ECE6000	Nintendo 64 – Nintendo Classics	review	keys Polar does not read: jit_boot_route, nro_optional
+0100C9C00E25C000	Mario Golf: Super Rush	polar	
+0100C9F009F7A000	Xenoblade Chronicles 2: Torna - The Golden Country	review	uses upstream helpers ported into dm/tools/nxn_compat_engine_patches.py (bf2_camera_binding, bf2_camera_step): they load, but have not run against Polar's tools on a real dump
+0100CA9002322000	SteamWorld Dig 2	polar	
+0100CAA026246000	Warhammer Survivors	polar	
+0100CB000A142000	Phoenix Wright: Ace Attorney Trilogy	ready	
+0100CB9018F5A000	Another Code: Recollection	ready	
+0100CBB027BA4000	Avatar Legends™: The Fighting Game	ready	
+0100CBF022E18000	NBA 2K26	ready	
+0100CC00102B4000	Tony Hawk’s™ Pro Skater™ 1 + 2	ready	
+0100CC80140F8000	TRIANGLE STRATEGY	polar	
+0100CCF012E9A000	ENDER LILIES: Quietus of the Knights	polar	
+0100CD3010AE2000	Crysis 3 Remastered	review	keys Polar does not read: mem_39bit | ini_defaults.tsv: Polar has no dm/tools/ini_defaults.py to apply it
+0100CD4012DCA000	ROMANCE OF THE THREE KINGDOMS XIV with Power-Up Kit (Asia)	ready	
+0100CD701434C000	Twelve Minutes	polar	
+0100CD801CE5E000	Balatro	polar	upstream's profile differs (--update-shared takes it)
+0100CE4010AAC000	FINAL FANTASY CRYSTAL CHRONICLES Remastered Edition	polar	upstream's profile differs (--update-shared takes it)
+0100CEA007D08000	Crypt of the NecroDancer	ready	
+0100CF5010FEC000	Bayonetta Origins: Cereza and the Lost Demon	polar	upstream's profile differs (--update-shared takes it)
+0100CFD00AFDE000	ACA NEOGEO THE KING OF FIGHTERS 2002	ready	
+0100D0400D27A000	Romancing SaGa 3	blocked	patches.py function-matched rules fail Polar's checks: AttributeError: 'types.SimpleNamespace' object has no attribute 'unity_qs' (its frame-step stub reads a context field Polar's rewriter does not provide)
+0100D0B00FB74000	XCOM 2 Collection	polar	
+0100D0B00FB74001	XCOM 2 Collection: XCOM 2	polar	
+0100D0B00FB74002	XCOM 2 Collection: War of the Chosen	polar	
+0100D0B01C4F4000	METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version	ready	
+0100D0B01C4F4001	METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version (Database)	ready	
+0100D0B01C4F4002	METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version (Game)	review	ini_defaults.tsv: Polar has no dm/tools/ini_defaults.py to apply it
+0100D0B01C4F4003	METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version (MGS1)	ready	
+0100D1801A0F4000	Risk of Rain Returns	ready	
+0100D2C024D06000	Love Is All Around 2	polar	
+0100D2D009028000	INSIDE	ready	
+0100D2D0190A4000	NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS	polar	
+0100D2F00D5C0000	Nintendo Switch Sports	ready	
+0100D3D02477A000	Suika Game Planet	ready	
+0100D440269E8000	Farming Simulator 26: Nintendo Switch Edition	polar	
+0100D4900E82C000	Metro 2033 Redux	polar	
+0100D4A012FF2000	Two Point Campus	ready	
+0100D5501857E000	Sam & Max: The Devil's Playhouse	polar	
+0100D560102C8000	BioShock Infinite: The Complete Edition	ready	
+0100D5B026844000	Silver Pines	polar	
+0100D71004694000	Minecraft for Nintendo Switch	polar	
+0100D7B01AE58000	Picross S+	ready	
+0100D7C01F254000	DRAGON QUEST I & II HD-2D Remake	polar	
+0100D800117F4000	Re:ZERO -Starting Life in Another World- The Prophecy of the Throne	polar	
+0100D870045B6000	Nintendo Entertainment System – Nintendo Classics	ready	
+0100D9F01D474000	Rhythm Heaven Groove	polar	
+0100DA801624E000	TUNIC	polar	upstream's profile differs (--update-shared takes it)
+0100DAE01E4C8000	STORY OF SEASONS: Grand Bazaar	ready	
+0100DBD024EF6000	BLUE REFLECTION Quartet	ready	
+0100DBD024EF6001	BLUE REFLECTION Quartet	ready	
+0100DBD024EF6002	BLUE REFLECTION Quartet	ready	
+0100DBD024EF6003	BLUE REFLECTION Quartet	ready	
+0100DBD024EF6004	BLUE REFLECTION Quartet	ready	
+0100DBD024EF6005	BLUE REFLECTION Quartet	ready	
+0100DBF01000A000	Burnout Paradise Remastered	polar	
+0100DC60167B4000	Capcom Arcade 2nd Stadium	ready	
+0100DC601B96E000	Dungeons of Dreadrock - The Dead King's Secret	ready	
+0100DC800A602000	GRID Autosport	review	keys Polar does not read: glslc_capture_route | feral_defaults.tsv: Polar has no dm/tools/feral_defaults.py to apply it
+0100DCA0064A6000	Luigi's Mansion 3	polar	
+0100DCD01525A000	Persona 3 Portable	ready	adapted: added tex_flush_upload on (upstream has it on for every game; Polar requires it with tex_dirty_upload on)
+0100DCD01E9EE000	LUNAR Remastered Collection	ready	
+0100DCD01E9EE001	LUNAR Remastered Collection	ready	
+0100DCD01E9EE002	LUNAR Remastered Collection	ready	
+0100DCD01F306000	Mina the Hollower	ready	
+0100DD300CF3A000	Timespinner	ready	
+0100DE501433A000	Tetris® Effect: Connected	review	uses upstream helpers ported into dm/tools/nxn_compat_nso_match.py (adrp_add_target): they load, but have not run against Polar's tools on a real dump
+0100DEC01622A000	Chicory: A Colorful Tale	ready	
+0100DF3014170000	Danganronpa S: Ultimate Summer Camp	ready	
+0100E000191B4000	Rune Factory 3 Special	ready	
+0100E000276F6000	The Wolf Among Us Remastered	ready	
+0100E05011350000	Wingspan	ready	
+0100E0A01DD20000	Beyond Good & Evil - 20th Anniversary Edition	review	ini_defaults.tsv: Polar has no dm/tools/ini_defaults.py to apply it
+0100E12013C1A000	Tactics Ogre: Reborn	ready	
+0100E2F014F46000	NINJA GAIDEN Σ	ready	
+0100E3401D660000	ACE COMBAT™7: SKIES UNKNOWN DELUXE EDITION	ready	
+0100E44016C22000	Patrick's Parabox	polar	upstream's profile differs (--update-shared takes it)
+0100E46006708000	Terraria	ready	
+0100E5600D446000	Ni no Kuni Wrath of the White Witch	blocked	arch 32: 32-bit games need upstream's ARM32 translator, which Polar does not have
+0100E5E01C098000	Darkest Dungeon II	ready	
+0100E65002BB8000	Stardew Valley	polar	
+0100E66010ADE000	Crysis Remastered	review	keys Polar does not read: mem_39bit | ini_defaults.tsv: Polar has no dm/tools/ini_defaults.py to apply it
+0100E67012924000	The Witcher 3: Wild Hunt	ready	
+0100E7A019246000	Library Of Ruina	ready	
+0100E870163CA000	Batman: Arkham Asylum	polar	upstream's profile differs (--update-shared takes it)
+0100E910103B4000	Thronebreaker: The Witcher Tales	polar	
+0100E95004038000	Xenoblade Chronicles 2	polar	upstream's profile differs (--update-shared takes it)
+0100EA300DE6E000	Réussir : Code de la route	polar	
+0100EA80032EA000	New Super Mario Bros. U Deluxe	blocked	arch 32: 32-bit games need upstream's ARM32 translator, which Polar does not have
+0100EB100AB42000	FINAL FANTASY XII THE ZODIAC AGE	polar	
+0100EB2001DCC000	ACA NEOGEO THE KING OF FIGHTERS '94	ready	
+0100EBE002B3E000	ACA NEOGEO METAL SLUG	ready	
+0100EBF00E702000	STAR OCEAN First Departure R	ready	
+0100EC70226F0000	Monument Valley 3	ready	
+0100EC9010258000	Streets of Rage 4	polar	
+0100ECD018EBE000	Paper Mario: The Thousand-Year Door	polar	
+0100ED400EEC2000	STORY OF SEASONS: Friends of Mineral Town	polar	
+0100ED7012DB2000	ROMANCE OF THE THREE KINGDOMS XIV: Diplomacy and Strategy Expansion Pack	polar	
+0100EE601A408000	Arcade Archives TETRIS THE ABSOLUTE THE GRAND MASTER 2 PLUS	ready	
+0100EF100AFE6000	ACA NEOGEO THE KING OF FIGHTERS 2003	ready	
+0100EF802631A000	Bluey's Quest For The Gold Pen	ready	
+0100EF901E552000	ENDER MAGNOLIA: Bloom in the Mist	ready	
+0100F0E0136BE000	Uncharted Waters IV with Power-Up Kit HD Version	ready	
+0100F2200C984000	Mortal Kombat 11	polar	
+0100F28011892000	Overcooked! All You Can Eat	polar	
+0100F2900B3E2000	Killer Queen Black	ready	
+0100F2C0115B6000	The Legend of Zelda: Tears of the Kingdom	polar	upstream's profile differs (--update-shared takes it)
+0100F300169B6000	GRIME	ready	
+0100F43008C44000	Pokémon Legends: Z-A	polar	upstream's profile differs (--update-shared takes it)
+0100F4300BF2C000	New Pokémon Snap	ready	
+0100F4C009322000	Pikmin 3 Deluxe	blocked	arch 32: 32-bit games need upstream's ARM32 translator, which Polar does not have
+0100F57028F40000	StarVaders	ready	
+0100F5D01DA3A000	Brain Memory Training Academy	polar	upstream's profile differs (--update-shared takes it)
+0100F7300B24E000	Sega Mega Drive Classics	ready	
+0100F7901971C000	Dungeons 4 - Nintendo Switch™ Edition	ready	
+0100F7E00C70E000	Hogwarts Legacy	polar	upstream's profile differs (--update-shared takes it)
+0100F9600E746000	ESP Ra.De. Ψ	polar	
+0100F9F00C696000	Crash™ Team Racing Nitro-Fueled	polar	upstream's profile differs (--update-shared takes it)
+0100FA501AF90000	Castlevania Dominus Collection	ready	
+0100FA801DB0A000	PARANORMASIGHT: The Mermaid's Curse	ready	
+0100FAA020246000	Tetris® Forever	ready	
+0100FB700D224000	Layton's Mystery Journey: Katrielle and the Millionaires' Conspiracy – Deluxe Edition	ready	
+0100FBD013AB6000	SnowRunner	ready	
+0100FCF002A58000	Ultimate Chicken Horse	ready	
+0100FD8022DAA000	Super Mario Galaxy 2	polar	
+0100FE701475A000	Teenage Mutant Ninja Turtles: Shredder's Revenge	polar	
+0100FF500E34A000	Xenoblade Chronicles: Definitive Edition	polar	upstream's profile differs (--update-shared takes it)
+040000B0196AA000	Red Dead Redemption: Nintendo Switch 2 Edition	ready	
+04000470212CE000	Kunitsu-Gami: Path of the Goddess	ready	
+0400101024F7A000	Resident Evil 7 Biohazard Gold Edition	ready	
+040012F028BC2000	The Witcher 3: Wild Hunt — Nintendo Switch 2 Edition	ready	
+040013C00E930000	Hollow Knight: Silksong – Nintendo Switch 2 Edition	ready	
+040015100B514001	Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park	polar	upstream's profile differs (--update-shared takes it)
+0400152000022000	Mario Kart 8 Deluxe	ready	
+040019A01E2F2001	Metroid Prime 4: Beyond – Nintendo Switch 2 Edition	ready	
+0400245021D2C000	Yoshi and the Mysterious Book	polar	
+0400303021AAC000	DELTARUNE	ready	
+040032B023CA4000	Orbitals	polar	upstream's profile differs (--update-shared takes it)
+0400341027E14000	Stellar Blade Complete Edition	ready	
+0400380020056000	Splatoon Raiders	polar	upstream's profile differs (--update-shared takes it)
+04003F40232DE000	Hyrule Warriors: Age of Imprisonment	polar	
+040041E0212AE000	Fast Fusion	polar	upstream's profile differs (--update-shared takes it)
+0400453019AA8001	Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition	polar	
+0400486024DEC000	The Legend of Zelda: Ocarina of Time	polar	upstream's profile differs (--update-shared takes it)
+04004D300C5AE001	Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World	polar	upstream's profile differs (--update-shared takes it)
+0400569027BF4000	Resident Evil 4	polar	
+040057C02159A000	Nintendo Switch 2 Welcome Tour	polar	upstream's profile differs (--update-shared takes it)
+04006F8002326000	Animal Crossing: New Horizons – Nintendo Switch 2 Edition	ready	
+040074A01BF12000	Donkey Kong Bananza	polar	upstream's profile differs (--update-shared takes it)
+040074F013262001	Xenoblade Chronicles 3 – Nintendo Switch 2 Edition	ready	
+040077201BE50000	Kirby Air Riders	polar	upstream's profile differs (--update-shared takes it)
+04007EF00011E001	The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition	ready	
+04007EF01F8AE000	Fire Emblem Fortune's Weave	polar	upstream's profile differs (--update-shared takes it)
+04008C6024BB4000	The Elder Scrolls V: Skyrim Anniversary Edition	blocked	patches.py function-matched rules fail Polar's checks: ValueError: a frame-step rule needs name, size, fingerprints and stub (and may name others or called_by) (upstream's newer rule kinds: locate / calls / fps_60, which Polar's rewriter cannot apply yet)
+04008E001F098000	Nintendo Switch Sports Resort	polar	
+040091C0232EE000	Persona 3 Reload	polar	upstream's profile differs (--update-shared takes it)
+0400921025B32000	Sonic Frontiers Definitive Edition	polar	
+040093D0233B0000	FINAL FANTASY VII REMAKE INTERGRADE	ready	
+04009570209F8000	Hogwarts Legacy	ready	
+0400984020BE8000	eFootball Kick-Off!	ready	
+0400A3A01EE4C000	Pokemon Pokopia	polar	upstream's profile differs (--update-shared takes it)
+0400A3D008C5C000	Pokémon Scarlet – Nintendo Switch 2 Edition	ready	
+0400A58024718000	Resident Evil Requiem	ready	
+0400A71024D16000	The Elder Scrolls IV: Oblivion Remastered	ready	
+0400B6302227E000	The Adventures of Elliot: The Millennium Tales	ready	
+0400B7C00933A000	Pikmin 4 – Nintendo Switch 2 Edition	ready	
+0400C3F00006E000	Mario Kart World	polar	upstream's profile differs (--update-shared takes it)
+0400C76024710000	PRAGMATA	polar	upstream's profile differs (--update-shared takes it)
+0400CA902660C000	Devil May Cry 5	polar	upstream's profile differs (--update-shared takes it)
+0400D4201C6EA000	Mario Tennis Fever	polar	upstream's profile differs (--update-shared takes it)
+0400DC401FCE6000	Bravely Default Flying Fairy HD Remaster	ready	
+0400DDB020648000	Cyberpunk 2077	ready	
+0400E88025B1A000	Star Fox	polar	upstream's profile differs (--update-shared takes it)
+0400E95004038001	Xenoblade Chronicles 2 – Nintendo Switch 2 Edition	polar	upstream's profile differs (--update-shared takes it)
+0400F2C0115B6001	The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition	ready	adapted: added tex_flush_upload on (upstream has it on for every game; Polar requires it with tex_dirty_upload on)
+0400F43008C44001	Pokémon Legends: Z-A – Nintendo Switch 2 Edition	ready	
+0400F5802371E000	ELDEN RING Tarnished Edition	ready	
+0400FF500E34A001	Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition	polar	

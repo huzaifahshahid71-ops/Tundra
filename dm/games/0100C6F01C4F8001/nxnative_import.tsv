@@ -1,0 +1,4 @@
+# Imported from upstream nxnative by scripts/sync_nxnative.py. The profile is upstream's; a new run refreshes it (delete this file to keep it as Polar's own).
+upstream	6304ee3c50f92b400dc1fc8dd4e2c35950b70c69 2026-12-15
+status	review
+issue	uses upstream helpers ported into dm/tools/nxn_compat_engine_patches.py (peace_walker_60_fps, peace_walker_60_fps_binding, peace_walker_render_thread_sync, peace_walker_render_thread_sync_binding): they load, but have not run against Polar's tools on a real dump
